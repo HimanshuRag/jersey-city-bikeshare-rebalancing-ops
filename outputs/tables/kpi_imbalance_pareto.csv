@@ -1,0 +1,109 @@
+station_rank,station_id,station_name,sum_am_abs_net_flow,cumulative_share_pct
+1,JC115,Grove St PATH,4469.0,10.88
+2,HB609,River St & 1 St,3110.0,18.45
+3,JC109,Bergen Ave & Sip Ave,1526.0,22.16
+4,HB103,South Waterfront Walkway - Sinatra Dr & 1 St,975.0,24.54
+5,HB612,Newark St & Washington St,961.0,26.88
+6,JC116,Exchange Pl,957.0,29.21
+7,HB101,Hoboken Terminal - Hudson St & Hudson Pl,867.0,31.32
+8,HB107,Hudson Pl & Hoboken Terminal,850.0,33.39
+9,JC009,Hamilton Park,764.0,35.25
+10,HB201,12 St & Sinatra Dr N,747.0,37.06
+11,HB502,11 St & Washington St,692.0,38.75
+12,JC052,Liberty Light Rail,679.0,40.4
+13,JC066,Newport PATH,647.0,41.98
+14,JC023,Brunswick St,645.0,43.55
+15,JC118,Pacific Ave & Communipaw Ave,637.0,45.1
+16,HB401,Southwest Park - Jackson St & Observer Hwy,569.0,46.48
+17,JC013,Marin Light Rail,559.0,47.84
+18,HB304,7 St & Monroe St,558.0,49.2
+19,JC075,Monmouth & 6th,530.0,50.49
+20,JC103,Journal Square,529.0,51.78
+21,JC098,Washington St,513.0,53.03
+22,JC081,Brunswick & 6th,505.0,54.26
+23,JC082,Manila & 1st,479.0,55.42
+24,HB404,Mama Johnson Field - 4 St & Jackson St,455.0,56.53
+25,JC055,McGinley Square,454.0,57.64
+26,JC105,Hoboken Ave at Monmouth St,446.0,58.72
+27,JC022,Oakland Ave,436.0,59.78
+28,HB305,9 St HBLR - Jackson St & 8 St,432.0,60.83
+29,JC027,Jersey & 6th St,429.0,61.88
+30,JC078,Lafayette Park,421.0,62.9
+31,HB402,Madison St & 1 St,419.0,63.92
+32,JC003,City Hall,419.0,64.94
+33,JC002,Paulus Hook,404.0,65.93
+34,JC149,Washington St & Morgan St,391.0,66.88
+35,HB301,4 St & Grand St,387.0,67.82
+36,JC057,Riverview Park,382.0,68.75
+37,JC117,Dr. Lena Edwards Park,379.0,69.67
+38,HB302,6 St & Grand St,370.0,70.57
+39,HB408,Marshall St & 2 St,368.0,71.47
+40,JC053,Lincoln Park,367.0,72.36
+41,HB602,Stevens - River Ter & 6 St,354.0,73.23
+42,HB611,4 St & River St,354.0,74.09
+43,JC095,Bergen Ave,339.0,74.91
+44,JC102,Grand St,338.0,75.74
+45,JC014,Columbus Drive,333.0,76.55
+46,JC072,Morris Canal,333.0,77.36
+47,JC076,Dixon Mills,325.0,78.15
+48,HB503,Madison St & 10 St,314.0,78.91
+49,HB501,Columbus Park - Clinton St & 9 St,311.0,79.67
+50,HB202,14 St Ferry - 14 St & Shipyard Ln,300.0,80.4
+51,JC035,Van Vorst Park,297.0,81.12
+52,HB610,Adams St & 12 St,292.0,81.83
+53,JC084,Communipaw & Berry Lane,290.0,82.54
+54,JC020,Baldwin at Montgomery,283.0,83.23
+55,JC110,JC Medical Center,280.0,83.91
+56,HB303,Clinton St & 7 St,272.0,84.57
+57,JC093,Fairmount Ave,262.0,85.21
+58,JC077,Astor Place,259.0,85.84
+59,HB407,Adams St & 2 St,255.0,86.46
+60,JC080,Leonard Gordon Park,253.0,87.08
+61,HB505,Willow Ave & 12 St,242.0,87.67
+62,JC024,Pershing Field,233.0,88.23
+63,JC059,Heights Elevator,231.0,88.8
+64,HB603,8 St & Washington St,228.0,89.35
+65,JC008,Newport Pkwy,226.0,89.9
+66,JC038,Essex Light Rail,223.0,90.44
+67,JC074,Jersey & 3rd,214.0,90.96
+68,JC034,Christ Hospital,212.0,91.48
+69,HB506,Grand St & 14 St,201.0,91.97
+70,JC094,Glenwood Ave,200.0,92.46
+71,HB601,Church Sq Park - 5 St & Park Ave,193.0,92.93
+72,JC065,Dey St,188.0,93.38
+73,JC006,Warren St,167.0,93.79
+74,JC019,Hilltop,164.0,94.19
+75,JC099,Montgomery St,164.0,94.59
+76,JC097,York St & Marin Blvd,161.0,94.98
+77,HB608,2 St & Park Ave,159.0,95.37
+78,HB203,Bloomfield St & 15 St,150.0,95.73
+79,JC032,Newark Ave,150.0,96.1
+80,HB105,City Hall - Washington St & 1 St,148.0,96.46
+81,HB409,Clinton St & Newark St,138.0,96.79
+82,JC122,Union St & Bergen Ave,113.0,97.07
+83,JC120,Arlington Ave & Bramhall Ave,105.0,97.32
+84,JC121,MLK Dr & Bramhall Ave,101.0,97.57
+85,JC135,Danforth Ave & Sullivan Dr,91.0,97.79
+86,JC018,5 Corners Library,88.0,98.01
+87,JC124,West Side Ave Light Rail,88.0,98.22
+88,JC123,Carteret Ave & Arlington Ave,84.0,98.43
+89,JC145,Mallory Ave & Roosevelt Ave,84.0,98.63
+90,JC063,Jackson Square,53.0,98.76
+91,JC051,Union St,46.0,98.87
+92,JC127,Arlington Ave & Wilkinson Ave,44.0,98.98
+93,JC134,Wade St & MLK Dr,44.0,99.08
+94,JC119,Garfield Light Rail,43.0,99.19
+95,JC147,Stegman St & Ocean Ave,40.0,99.29
+96,JC140,Caven Point Recreation Fields,39.0,99.38
+97,JC133,Richard St Light Rail,38.0,99.47
+98,JC108,Bergen Ave & Stegman St,32.0,99.55
+99,JC132,Van Nostrand Ave & Ocean Ave,29.0,99.62
+100,JC139,Danforth Light Rail,29.0,99.69
+101,JC143,MLK Dr & Bayview Ave,27.0,99.76
+102,JC142,Culver Ave & JFK Blvd,22.0,99.81
+103,JC107,Grant Ave & MLK Dr,21.0,99.86
+104,JC131,West Side Ave & Stegman Pkwy,21.0,99.91
+105,JC144,Danforth Ave & JFK Blvd,13.0,99.95
+106,JC138,Ocean Ave & New St,11.0,99.97
+107,JC137,Ferris Triangle Park,9.0,100.0
+108,JC130,Woodlawn Ave & Sterling Ave,2.0,100.0

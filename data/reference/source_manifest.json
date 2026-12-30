@@ -1,0 +1,137 @@
+{
+  "dataset": "Citi Bike System Data - Jersey City trip histories",
+  "publisher": "Lyft Bikes and Scooters, LLC (operator of Citi Bike)",
+  "dataset_url": "https://citibikenyc.com/system-data",
+  "bucket_index": "https://s3.amazonaws.com/tripdata/index.html",
+  "license": "NYCBS Data Use Policy (Citi Bike Data Sharing Policy)",
+  "license_url": "https://citibikenyc.com/data-sharing-policy",
+  "scope": "Trips started 1 December 2025 to 30 November 2026 (files JC-202512 to JC-202611)",
+  "columns": [
+    "ride_id",
+    "rideable_type",
+    "started_at",
+    "ended_at",
+    "start_station_name",
+    "start_station_id",
+    "end_station_name",
+    "end_station_id",
+    "start_lat",
+    "start_lng",
+    "end_lat",
+    "end_lng",
+    "member_casual"
+  ],
+  "total_rows": 987285,
+  "downloaded_on": "2026-12-30",
+  "synthetic_data": false,
+  "files": [
+    {
+      "month": "2025-12",
+      "zip_file": "JC-202512-citibike-tripdata.csv.zip",
+      "url": "https://s3.amazonaws.com/tripdata/JC-202512-citibike-tripdata.csv.zip",
+      "zip_sha256": "870665cc27edf8cbf7cf609f7f20ca22edfa46f7c0cdcaa0fb20280e4182991d",
+      "csv_file": "JC-202512-citibike-tripdata.csv",
+      "csv_sha256": "6615d83eb5c80f78378e1d8b05b0b52a45e9f5a8420390cdb2525e4c907b85b9",
+      "rows": 48474
+    },
+    {
+      "month": "2026-01",
+      "zip_file": "JC-202601-citibike-tripdata.zip",
+      "url": "https://s3.amazonaws.com/tripdata/JC-202601-citibike-tripdata.zip",
+      "zip_sha256": "0178780d0dfdfe2f9170681a8e1964bd1120414b4af61f3adc75c9580947c9bb",
+      "csv_file": "JC-202601-citibike-tripdata.csv",
+      "csv_sha256": "4026187c1db744f1cf102b93676d604f6f8581df1cc91f7383f20e333d81c838",
+      "rows": 40044
+    },
+    {
+      "month": "2026-02",
+      "zip_file": "JC-202602-citibike-tripdata.csv.zip",
+      "url": "https://s3.amazonaws.com/tripdata/JC-202602-citibike-tripdata.csv.zip",
+      "zip_sha256": "e35fd1f94ac9f5fd2a1ab761a3b46828da590f081cd3f31ce079a0a1351252ee",
+      "csv_file": "JC-202602-citibike-tripdata.csv",
+      "csv_sha256": "10c26397d4bd3801af1a120bb8ebcd59eff5dd498b26e14b526a0f51ac8770bd",
+      "rows": 25809
+    },
+    {
+      "month": "2026-03",
+      "zip_file": "JC-202603-citibike-tripdata.csv.zip",
+      "url": "https://s3.amazonaws.com/tripdata/JC-202603-citibike-tripdata.csv.zip",
+      "zip_sha256": "8984a8135e85194e67ee413b908319bb27ee03a818c7d0607e55050aba5ac78b",
+      "csv_file": "JC-202603-citibike-tripdata.csv",
+      "csv_sha256": "500dde9f6d4e119fef84e972c6a347da994009ec907355793fcc6f8cb88267cb",
+      "rows": 62367
+    },
+    {
+      "month": "2026-04",
+      "zip_file": "JC-202604-citibike-tripdata.zip",
+      "url": "https://s3.amazonaws.com/tripdata/JC-202604-citibike-tripdata.zip",
+      "zip_sha256": "bb9e73212280a0106f3deb576363c413dff1ff0b474ff7194059c07476fb07bf",
+      "csv_file": "JC-202604-citibike-tripdata.csv",
+      "csv_sha256": "70302c0a123b14e504b9670dae4ce602a4179be0197ee7eabb47d11a15a4aa7d",
+      "rows": 82272
+    },
+    {
+      "month": "2026-05",
+      "zip_file": "JC-202605-citibike-tripdata.csv.zip",
+      "url": "https://s3.amazonaws.com/tripdata/JC-202605-citibike-tripdata.csv.zip",
+      "zip_sha256": "cf1c2ce5430eb58b45df545ac4981d2c78f6ff154b40dc0167408cb31dcbb136",
+      "csv_file": "JC-202605-citibike-tripdata.csv",
+      "csv_sha256": "9990b840c607fa5febdfee14c9e1adfd05042bc21ba7b69e24d5cd17e12873f9",
+      "rows": 95350
+    },
+    {
+      "month": "2026-06",
+      "zip_file": "JC-202606-citibike-tripdata.csv.zip",
+      "url": "https://s3.amazonaws.com/tripdata/JC-202606-citibike-tripdata.csv.zip",
+      "zip_sha256": "db9ef503532e30edfef457553a827d7485e2c9442ec131a538ae75f8d464322d",
+      "csv_file": "JC-202606-citibike-tripdata.csv",
+      "csv_sha256": "27c949a5dda504f3b2c9257c3e1caf5b62275be5b7ade14661febdc80bbe327b",
+      "rows": 109897
+    },
+    {
+      "month": "2026-07",
+      "zip_file": "JC-202607-citibike-tripdata.csv.zip",
+      "url": "https://s3.amazonaws.com/tripdata/JC-202607-citibike-tripdata.csv.zip",
+      "zip_sha256": "13618a51bb41cb20cf88796282fc9e2355e16d41aac534eb26ade90ed0707aad",
+      "csv_file": "JC-202607-citibike-tripdata.csv",
+      "csv_sha256": "62c7436bf3fe6452fc4d3187f3845df25d69ed9deeb919404011cf976530c2f7",
+      "rows": 109095
+    },
+    {
+      "month": "2026-08",
+      "zip_file": "JC-202608-citibike-tripdata.csv.zip",
+      "url": "https://s3.amazonaws.com/tripdata/JC-202608-citibike-tripdata.csv.zip",
+      "zip_sha256": "74cbe35022888397e3ad4635188117ba594f80c55dda49f9701e73b5de81f108",
+      "csv_file": "JC-202608-citibike-tripdata.csv",
+      "csv_sha256": "e35c3586292ccdb6786440f7c8a1173fdd50ded3702104c72e2600e163a44dba",
+      "rows": 111227
+    },
+    {
+      "month": "2026-09",
+      "zip_file": "JC-202609-citibike-tripdata.csv.zip",
+      "url": "https://s3.amazonaws.com/tripdata/JC-202609-citibike-tripdata.csv.zip",
+      "zip_sha256": "d04ae5e667fba05b1a9bd7dafd95d85afab21a8069bed9b35ac5867469fc9414",
+      "csv_file": "JC-202609-citibike-tripdata.csv",
+      "csv_sha256": "7dceac4be4b3aec02a292a28ebfb5360bc4f8908a41b631689cc3aa8faebec1c",
+      "rows": 106628
+    },
+    {
+      "month": "2026-10",
+      "zip_file": "JC-202610-citibike-tripdata.zip",
+      "url": "https://s3.amazonaws.com/tripdata/JC-202610-citibike-tripdata.zip",
+      "zip_sha256": "668a9611988a08b157be9efabd1deccdabbe9c194159cfc3ba17d37b3973bc47",
+      "csv_file": "JC-202610-citibike-tripdata.csv",
+      "csv_sha256": "ef82d6c916158bab1fffc99d96b71e633720cc98d1f6dcb930abb9e522569524",
+      "rows": 111446
+    },
+    {
+      "month": "2026-11",
+      "zip_file": "JC-202611-citibike-tripdata.zip",
+      "url": "https://s3.amazonaws.com/tripdata/JC-202611-citibike-tripdata.zip",
+      "zip_sha256": "426c9ff5fd74d362fdbe1a73f355c9ddd7d4e510229f24049eb7fe8aa443393a",
+      "csv_file": "JC-202611-citibike-tripdata.csv",
+      "csv_sha256": "75ab2ae035ae06001db47b486136c529734f3c80486d90cb2c3a77a55c01dc8a",
+      "rows": 84676
+    }
+  ]
+}

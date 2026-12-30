@@ -1,0 +1,21 @@
+check_id,check_name,severity,result,treatment
+1,source rows,info,987285,Rows in the 12 published monthly files.
+2,duplicate ride_id copies,warning,18,Same ride published in two consecutive monthly files; the later copy is removed.
+3,duplicate copies with conflicting values,critical,0,Pipeline stops if two copies of one ride disagree.
+4,unparseable timestamps or required values,critical,0,Pipeline stops if any required value is invalid.
+5,started before analysis window,warning,2,Trips from 30 Nov 2025 published in the December file; excluded.
+6,started after analysis window,warning,0,Excluded.
+7,analysis trips,info,987265,Unique rides that started in the 12-month window.
+8,missing start station,warning,3,Counted in demand totals; excluded from station flows.
+9,missing end station,warning,5180,Bike not returned to a station; counted as a departure only and reported as an undocked trip.
+10,ended at a New York City station,info,2875,Cross-river trips leave the local network; counted as departures only.
+11,negative duration (DST fall-back),warning,18,All started in the repeated 01:00 hour on 1 Nov 2026; one hour added.
+12,trip spans DST spring-forward gap,warning,6,One hour removed from the recorded duration.
+13,started in ambiguous fall-back hour,info,187,Includes the negative-duration trips; others cannot be corrected and are retained.
+14,negative duration after correction,critical,0,Must be zero after DST correction.
+15,duration under 60 seconds,info,0,Publisher removes trips under 60 seconds; expected to be zero.
+16,duration over 24 hours,warning,590,Retained for flows and undocked-bike KPIs; excluded from duration KPIs.
+17,station ID with more than one name,warning,1,Name standardised to the most frequent spelling.
+18,start coordinates missing or outside study area,warning,3,The same 3 trips that have no start station; no coordinates outside the Jersey City and Hoboken bounding box.
+19,local stations,info,114,Jersey City (JC) and Hoboken (HB) station IDs seen in the window.
+20,calendar days with no trips,warning,1,No trips recorded on 23 Feb 2026; kept as a zero day in per-day KPIs and flagged on the dashboard.

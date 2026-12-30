@@ -1,0 +1,5 @@
+period,day_type,days,avg_daily_departures,avg_daily_bike_deficit,imbalance_ratio_pct
+development,weekday,196,2597.7,175.7,6.29
+development,weekend,78,2248.4,175.8,7.52
+holdout,weekday,65,3529.8,195.6,5.21
+holdout,weekend,26,2819.2,200.6,6.98

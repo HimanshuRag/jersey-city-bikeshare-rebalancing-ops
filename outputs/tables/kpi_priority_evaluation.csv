@@ -1,0 +1,5 @@
+top_n,holdout_stations,share_of_stations_pct,capture_imbalance_rank_pct,capture_volume_rank_pct,capture_hindsight_pct,same_direction_stations,overlap_with_volume_list
+10,108,9.26,36.27,35.54,37.06,10,8
+15,108,13.89,43.55,40.98,45.1,15,9
+20,108,18.52,50.47,46.67,51.78,20,13
+30,108,27.78,62.43,55.49,62.9,30,19
